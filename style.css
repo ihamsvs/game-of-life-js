@@ -1,0 +1,51 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #202020;
+    color: white;
+    margin: 0;        /* Quitamos márgenes por defecto */
+    padding: 0;       /* Quitamos padding por defecto */
+    height: 100vh;    /* Forzamos a que ocupe el 100% de la altura visible */
+    overflow: hidden; /* Evitamos barras de scroll si nos pasamos un poco */
+}
+
+h1 { 
+    margin: 10px 0; 
+    font-size: 1.5rem;
+}
+
+.controls {
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+/* El contenedor ahora será flexible */
+#grid-container {
+    display: grid;
+    background-color: #000;
+    border: 1px solid #555;
+    /* Centramos la grilla en el espacio restante */
+    margin: auto; 
+}
+
+.cell {
+    /* Mantenemos el tamaño fijo de las células */
+    width: 20px;
+    height: 20px;
+    border: 1px solid #333;
+    box-sizing: border-box;
+    cursor: pointer;
+}
+
+.cell.alive {
+    background-color: #00ff00;
+    box-shadow: 0 0 5px #00ff00;
+}
+
+.dead {
+    background-color: #202020;
+}

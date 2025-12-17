@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juego de la Vida de Conway</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Juego de la Vida (Conway)</h1>
+
+    <div class="controls">
+        <button id="startBtn">Iniciar</button>
+        <button id="stopBtn" class="stop">Detener</button>
+        <button id="randomBtn">Aleatorio</button>
+        <button id="clearBtn">Limpiar</button>
+
+        <div class="controls">
+            <div style="display: inline-flex; align-items: center; margin-left: 10px;">
+                <label for="speedRange" style="margin-right: 5px;">Velocidad:</label>
+                <input type="range" id="speedRange" min="10" max="500" value="100">
+            </div>
+        </div>
+    </div>
+
+    <div id="grid-container"></div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
